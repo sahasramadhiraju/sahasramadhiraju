@@ -1,6 +1,6 @@
 <!-- Animated Typing Banner -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+YOUR_NAME;B.Tech+Computer+Science+Student;Passionate+About+Coding;Future+Software+Developer;Learning+and+Growing+Every+Day" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Hello%2C+I'm sahasramadhiraju;B.Tech+Computer+Science+Student;Passionate+About+Coding;Future+Software+Developer;Learning+and+Growing+Every+Day" alt="Typing Animation" />
 </div>
 
 <h3 align="center">💜 Turning ideas into code, one step at a time.</h3>
