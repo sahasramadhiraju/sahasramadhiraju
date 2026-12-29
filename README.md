@@ -1,19 +1,19 @@
 <!-- Animated Typing Banner -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Hello%2C+I'm sahasramadhiraju;B.Tech+Computer+Science+Student;Passionate+About+Coding;Future+Software+Developer;Learning+and+Growing+Every+Day" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Sahasra+Ashritha;B.Tech+Computer+Science+Student;Passionate+About+Coding;Future+Software+Developer;Learning+and+Growing+Every+Day" alt="Typing Animation" />
 </div>
 
 <h3 align="center">💜 Turning ideas into code, one step at a time.</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sahasramadhiraju&label=Profile%20Views&color=9333ea&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Sahasramadhiraju&label=Profile%20Views&color=9333ea&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I am a **second-year B.Tech Computer Science student** passionate about coding, software development, and exploring emerging technologies.
+I am a **second-year B.Tech Computer Science student** passionate about coding, software development, and exploring new technologies.
 
 I enjoy building creative projects, improving my problem-solving skills, and transforming innovative ideas into meaningful digital solutions.
 
@@ -45,14 +45,14 @@ I enjoy building creative projects, improving my problem-solving skills, and tra
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=C084FC&text_color=FFFFFF" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=FFFFFF" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sahasramadhiraju&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=C084FC&text_color=FFFFFF" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahasramadhiraju&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=FFFFFF" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=midnight-purple&hide_border=true&background=0D1117&ring=A855F7&fire=C084FC&currStreakLabel=A855F7" alt="GitHub Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=Sahasramadhiraju&theme=midnight-purple&hide_border=true&background=0D1117&ring=A855F7&fire=C084FC&currStreakLabel=A855F7" alt="GitHub Contribution Streak" />
 </div>
 
 ---
@@ -84,14 +84,11 @@ I enjoy building creative projects, improving my problem-solving skills, and tra
 ## 🌟 Let's Connect
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/Sahasramadhiraju">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=A855F7" alt="GitHub" />
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=A855F7" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL_ADDRESS">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email" />
+  <a href="mailto:Sahasramadhiraju07@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Gmail" />
   </a>
 </p>
 
